@@ -1,0 +1,2298 @@
+[
+ {
+  "id": "besan_chilla_paneer",
+  "name": "Besan Chilla with Paneer-Veg Stuffing",
+  "slots": [
+   "breakfast"
+  ],
+  "diet": "veg",
+  "cuisine": "North Indian",
+  "time_min": 20,
+  "calories": 380,
+  "protein": 22,
+  "carbs": 34,
+  "fat": 17,
+  "fibre": 7,
+  "cost": 32,
+  "ingredients": [
+   {
+    "name": "besan",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "paneer",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   },
+   {
+    "name": "green chilli",
+    "qty": 1.0,
+    "unit": "pcs"
+   }
+  ],
+  "steps": [
+   "Whisk besan with water, salt and ajwain into a batter.",
+   "Cook thin chillas on a non-stick tawa.",
+   "Fill with crumbled paneer, onion and tomato; fold and serve."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "high_protein",
+   "quick"
+  ],
+  "protein_source": "paneer"
+ },
+ {
+  "id": "soya_paratha",
+  "name": "Soya Granule Paratha with Curd",
+  "slots": [
+   "breakfast"
+  ],
+  "diet": "veg",
+  "cuisine": "North Indian",
+  "time_min": 25,
+  "calories": 420,
+  "protein": 24,
+  "carbs": 52,
+  "fat": 12,
+  "fibre": 9,
+  "cost": 22,
+  "ingredients": [
+   {
+    "name": "whole wheat flour",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "soya granules",
+    "qty": 25.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "curd",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Soak soya granules 10 min, squeeze and spice with onion.",
+   "Stuff into wheat dough and roll parathas.",
+   "Roast with a little oil; serve with curd."
+  ],
+  "allergens": [
+   "gluten",
+   "dairy",
+   "soy"
+  ],
+  "tags": [
+   "high_protein",
+   "budget"
+  ],
+  "protein_source": "soy"
+ },
+ {
+  "id": "moong_chilla",
+  "name": "Moong Dal Chilla with Mint Chutney",
+  "slots": [
+   "breakfast"
+  ],
+  "diet": "veg",
+  "cuisine": "North Indian",
+  "time_min": 20,
+  "calories": 300,
+  "protein": 18,
+  "carbs": 40,
+  "fat": 6,
+  "fibre": 8,
+  "cost": 15,
+  "ingredients": [
+   {
+    "name": "moong dal",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "coriander",
+    "qty": 10.0,
+    "unit": "g"
+   },
+   {
+    "name": "mint",
+    "qty": 10.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Soak and grind moong dal to a batter.",
+   "Add onion, coriander and spices.",
+   "Cook chillas; serve with mint chutney."
+  ],
+  "allergens": [],
+  "tags": [
+   "budget",
+   "high_protein"
+  ],
+  "protein_source": "dal"
+ },
+ {
+  "id": "masala_oats",
+  "name": "Masala Oats with Peanuts",
+  "slots": [
+   "breakfast"
+  ],
+  "diet": "veg",
+  "cuisine": "Modern Indian",
+  "time_min": 15,
+  "calories": 330,
+  "protein": 13,
+  "carbs": 50,
+  "fat": 8,
+  "fibre": 8,
+  "cost": 14,
+  "ingredients": [
+   {
+    "name": "rolled oats",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "peanuts",
+    "qty": 15.0,
+    "unit": "g"
+   },
+   {
+    "name": "mixed veg",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Temper cumin, onion and veg in oil.",
+   "Add oats, water and spices; cook 5 min.",
+   "Top with roasted peanuts."
+  ],
+  "allergens": [
+   "peanut"
+  ],
+  "tags": [
+   "quick",
+   "budget"
+  ],
+  "protein_source": "oats"
+ },
+ {
+  "id": "peanut_poha",
+  "name": "Peanut Poha with Sprouts",
+  "slots": [
+   "breakfast"
+  ],
+  "diet": "veg",
+  "cuisine": "Maharashtrian",
+  "time_min": 15,
+  "calories": 350,
+  "protein": 12,
+  "carbs": 55,
+  "fat": 9,
+  "fibre": 6,
+  "cost": 14,
+  "ingredients": [
+   {
+    "name": "poha",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "peanuts",
+    "qty": 15.0,
+    "unit": "g"
+   },
+   {
+    "name": "sprouted moong",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Rinse poha and drain.",
+   "Temper mustard, curry leaves, peanuts, onion; add sprouts.",
+   "Toss in poha, turmeric and lemon; steam 2 min."
+  ],
+  "allergens": [
+   "peanut"
+  ],
+  "tags": [
+   "quick",
+   "budget"
+  ],
+  "protein_source": "peanut"
+ },
+ {
+  "id": "ragi_dosa",
+  "name": "Ragi Dosa with Peanut Chutney",
+  "slots": [
+   "breakfast"
+  ],
+  "diet": "veg",
+  "cuisine": "South Indian",
+  "time_min": 25,
+  "calories": 340,
+  "protein": 11,
+  "carbs": 56,
+  "fat": 8,
+  "fibre": 7,
+  "cost": 16,
+  "ingredients": [
+   {
+    "name": "ragi flour",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "rice flour",
+    "qty": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "peanuts",
+    "qty": 15.0,
+    "unit": "g"
+   },
+   {
+    "name": "curd",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Mix ragi, rice flour, curd and water into a thin batter.",
+   "Pour and cook crisp dosas.",
+   "Serve with ground peanut chutney."
+  ],
+  "allergens": [
+   "peanut",
+   "dairy"
+  ],
+  "tags": [
+   "millet"
+  ],
+  "protein_source": "millet"
+ },
+ {
+  "id": "egg_bhurji_toast",
+  "name": "Egg Bhurji on Multigrain Toast",
+  "slots": [
+   "breakfast"
+  ],
+  "diet": "egg",
+  "cuisine": "Indian",
+  "time_min": 15,
+  "calories": 360,
+  "protein": 24,
+  "carbs": 28,
+  "fat": 17,
+  "fibre": 5,
+  "cost": 28,
+  "ingredients": [
+   {
+    "name": "eggs",
+    "qty": 3.0,
+    "unit": "pcs"
+   },
+   {
+    "name": "multigrain bread",
+    "qty": 2.0,
+    "unit": "pcs"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Saute onion, tomato and spices.",
+   "Scramble in the eggs until just set.",
+   "Serve on toasted multigrain bread."
+  ],
+  "allergens": [
+   "egg",
+   "gluten"
+  ],
+  "tags": [
+   "high_protein",
+   "quick"
+  ],
+  "protein_source": "egg"
+ },
+ {
+  "id": "omelette_wrap",
+  "name": "Masala Omelette Roti Wrap",
+  "slots": [
+   "breakfast"
+  ],
+  "diet": "egg",
+  "cuisine": "Fusion",
+  "time_min": 20,
+  "calories": 400,
+  "protein": 26,
+  "carbs": 34,
+  "fat": 18,
+  "fibre": 5,
+  "cost": 30,
+  "ingredients": [
+   {
+    "name": "eggs",
+    "qty": 3.0,
+    "unit": "pcs"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "capsicum",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Make two thin rotis.",
+   "Cook a masala omelette with onion and capsicum.",
+   "Roll the omelette inside a roti with green chutney."
+  ],
+  "allergens": [
+   "egg",
+   "gluten"
+  ],
+  "tags": [
+   "fusion",
+   "high_protein"
+  ],
+  "protein_source": "egg"
+ },
+ {
+  "id": "pb_banana_shake",
+  "name": "Peanut Butter Banana Protein Shake",
+  "slots": [
+   "breakfast",
+   "snack"
+  ],
+  "diet": "veg",
+  "cuisine": "Modern",
+  "time_min": 5,
+  "calories": 380,
+  "protein": 22,
+  "carbs": 38,
+  "fat": 14,
+  "fibre": 5,
+  "cost": 30,
+  "ingredients": [
+   {
+    "name": "milk",
+    "qty": 250.0,
+    "unit": "ml"
+   },
+   {
+    "name": "banana",
+    "qty": 1.0,
+    "unit": "pcs"
+   },
+   {
+    "name": "peanut butter",
+    "qty": 15.0,
+    "unit": "g"
+   },
+   {
+    "name": "skimmed milk powder",
+    "qty": 20.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Blend all ingredients with ice.",
+   "Serve immediately."
+  ],
+  "allergens": [
+   "dairy",
+   "peanut"
+  ],
+  "tags": [
+   "quick",
+   "high_protein",
+   "shake"
+  ],
+  "protein_source": "milk"
+ },
+ {
+  "id": "rajma_chawal",
+  "name": "Rajma Chawal with Onion Salad",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Punjabi",
+  "time_min": 40,
+  "calories": 520,
+  "protein": 20,
+  "carbs": 88,
+  "fat": 9,
+  "fibre": 15,
+  "cost": 28,
+  "ingredients": [
+   {
+    "name": "rajma",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "rice",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   },
+   {
+    "name": "curd",
+    "qty": 50.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Soak and pressure-cook rajma.",
+   "Simmer in onion-tomato masala.",
+   "Serve with steamed rice and salad."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "budget",
+   "comfort"
+  ],
+  "protein_source": "rajma"
+ },
+ {
+  "id": "chana_masala_roti",
+  "name": "Chana Masala with Whole-Wheat Roti",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "North Indian",
+  "time_min": 35,
+  "calories": 500,
+  "protein": 22,
+  "carbs": 78,
+  "fat": 12,
+  "fibre": 17,
+  "cost": 26,
+  "ingredients": [
+   {
+    "name": "chickpeas",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Pressure-cook soaked chickpeas.",
+   "Cook a masala base and simmer the chickpeas in it.",
+   "Serve with fresh rotis."
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "tags": [
+   "budget",
+   "fibre"
+  ],
+  "protein_source": "chickpea"
+ },
+ {
+  "id": "soya_pulao",
+  "name": "Soya Chunk Veg Pulao with Raita",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Indian",
+  "time_min": 30,
+  "calories": 480,
+  "protein": 28,
+  "carbs": 70,
+  "fat": 9,
+  "fibre": 10,
+  "cost": 24,
+  "ingredients": [
+   {
+    "name": "soya chunks",
+    "qty": 35.0,
+    "unit": "g"
+   },
+   {
+    "name": "rice",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "mixed veg",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "curd",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Soak soya chunks and squeeze dry.",
+   "Saute with whole spices and veg; add rice and water.",
+   "Cook covered; serve with raita."
+  ],
+  "allergens": [
+   "soy",
+   "dairy"
+  ],
+  "tags": [
+   "high_protein",
+   "one_pot",
+   "budget"
+  ],
+  "protein_source": "soy"
+ },
+ {
+  "id": "paneer_burrito_bowl",
+  "name": "Paneer Burrito Bowl",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Mexican-Indian fusion",
+  "time_min": 30,
+  "calories": 560,
+  "protein": 30,
+  "carbs": 66,
+  "fat": 18,
+  "fibre": 13,
+  "cost": 55,
+  "ingredients": [
+   {
+    "name": "paneer",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "rice",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "rajma",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "sweet corn",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Sear spiced paneer cubes.",
+   "Layer rice, rajma, corn and fresh salsa.",
+   "Top with paneer and a curd-lime dressing."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "fusion",
+   "high_protein"
+  ],
+  "protein_source": "paneer"
+ },
+ {
+  "id": "millet_khichdi",
+  "name": "Foxtail Millet Khichdi with Kadhi",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Indian",
+  "time_min": 35,
+  "calories": 440,
+  "protein": 17,
+  "carbs": 70,
+  "fat": 9,
+  "fibre": 9,
+  "cost": 20,
+  "ingredients": [
+   {
+    "name": "foxtail millet",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "moong dal",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "curd",
+    "qty": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "besan",
+    "qty": 10.0,
+    "unit": "g"
+   },
+   {
+    "name": "mixed veg",
+    "qty": 60.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Pressure-cook millet, moong and vegetables.",
+   "Whisk curd and besan; temper into kadhi.",
+   "Serve together."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "millet",
+   "comfort"
+  ],
+  "protein_source": "millet"
+ },
+ {
+  "id": "dal_roti_sabzi",
+  "name": "Dal Tadka, Roti and Seasonal Sabzi",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Indian",
+  "time_min": 40,
+  "calories": 470,
+  "protein": 19,
+  "carbs": 72,
+  "fat": 10,
+  "fibre": 12,
+  "cost": 22,
+  "ingredients": [
+   {
+    "name": "toor dal",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "mixed veg",
+    "qty": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Pressure-cook toor dal; temper with garlic and cumin.",
+   "Stir-fry seasonal vegetables.",
+   "Serve with rotis."
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "tags": [
+   "budget",
+   "comfort"
+  ],
+  "protein_source": "dal"
+ },
+ {
+  "id": "paneer_biryani",
+  "name": "Paneer Veg Biryani with Raita",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Hyderabadi",
+  "time_min": 45,
+  "calories": 600,
+  "protein": 28,
+  "carbs": 75,
+  "fat": 20,
+  "fibre": 6,
+  "cost": 65,
+  "ingredients": [
+   {
+    "name": "paneer",
+    "qty": 90.0,
+    "unit": "g"
+   },
+   {
+    "name": "rice",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "mixed veg",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "curd",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 10.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Marinate paneer and veg in spiced curd.",
+   "Par-boil the rice.",
+   "Layer and dum-cook for 15 min."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "celebration"
+  ],
+  "protein_source": "paneer"
+ },
+ {
+  "id": "chicken_curry_roti",
+  "name": "Chicken Curry with Roti",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "nonveg",
+  "cuisine": "North Indian",
+  "time_min": 40,
+  "calories": 540,
+  "protein": 40,
+  "carbs": 50,
+  "fat": 18,
+  "fibre": 6,
+  "cost": 60,
+  "ingredients": [
+   {
+    "name": "chicken",
+    "qty": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 10.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Brown onions; add ginger-garlic and spices.",
+   "Cook chicken in tomato gravy until tender.",
+   "Serve with rotis."
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "tags": [
+   "high_protein"
+  ],
+  "protein_source": "chicken"
+ },
+ {
+  "id": "egg_curry_rice",
+  "name": "Egg Curry with Rice",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "egg",
+  "cuisine": "Indian",
+  "time_min": 30,
+  "calories": 520,
+  "protein": 26,
+  "carbs": 66,
+  "fat": 16,
+  "fibre": 5,
+  "cost": 35,
+  "ingredients": [
+   {
+    "name": "eggs",
+    "qty": 3.0,
+    "unit": "pcs"
+   },
+   {
+    "name": "rice",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 10.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Boil and peel the eggs.",
+   "Prepare an onion-tomato gravy.",
+   "Simmer eggs in the gravy; serve with rice."
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "tags": [
+   "budget",
+   "comfort"
+  ],
+  "protein_source": "egg"
+ },
+ {
+  "id": "fish_curry_rice",
+  "name": "Coastal Fish Curry with Rice",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "pesc",
+  "cuisine": "Coastal Indian",
+  "time_min": 35,
+  "calories": 500,
+  "protein": 34,
+  "carbs": 62,
+  "fat": 12,
+  "fibre": 4,
+  "cost": 65,
+  "ingredients": [
+   {
+    "name": "fish",
+    "qty": 120.0,
+    "unit": "g"
+   },
+   {
+    "name": "rice",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "coconut milk",
+    "qty": 30.0,
+    "unit": "ml"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Make a coconut-tomato gravy with spices.",
+   "Add fish pieces; simmer 8 min.",
+   "Serve with rice."
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "tags": [
+   "high_protein"
+  ],
+  "protein_source": "fish"
+ },
+ {
+  "id": "soya_tikki_wrap",
+  "name": "Soya Tikki Whole-Wheat Wrap",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Fusion",
+  "time_min": 30,
+  "calories": 460,
+  "protein": 28,
+  "carbs": 52,
+  "fat": 14,
+  "fibre": 9,
+  "cost": 30,
+  "ingredients": [
+   {
+    "name": "soya granules",
+    "qty": 35.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "potato",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "curd",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 10.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Mix soaked soya, boiled potato and spices; shape tikkis.",
+   "Pan-roast or air-fry.",
+   "Wrap in roti with onion and curd-mint sauce."
+  ],
+  "allergens": [
+   "gluten",
+   "soy",
+   "dairy"
+  ],
+  "tags": [
+   "fusion",
+   "high_protein"
+  ],
+  "protein_source": "soy"
+ },
+ {
+  "id": "palak_paneer_roti",
+  "name": "Palak Paneer with Roti",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "North Indian",
+  "time_min": 35,
+  "calories": 520,
+  "protein": 27,
+  "carbs": 45,
+  "fat": 26,
+  "fibre": 8,
+  "cost": 52,
+  "ingredients": [
+   {
+    "name": "paneer",
+    "qty": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "spinach",
+    "qty": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 10.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Blanch and puree the spinach.",
+   "Cook with onion-garlic masala; add paneer.",
+   "Serve with rotis."
+  ],
+  "allergens": [
+   "dairy",
+   "gluten"
+  ],
+  "tags": [
+   "iron_rich"
+  ],
+  "protein_source": "paneer"
+ },
+ {
+  "id": "pasta_soya_bolognese",
+  "name": "Whole-Wheat Pasta with Soya Bolognese",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Italian fusion",
+  "time_min": 30,
+  "calories": 500,
+  "protein": 30,
+  "carbs": 68,
+  "fat": 11,
+  "fibre": 10,
+  "cost": 38,
+  "ingredients": [
+   {
+    "name": "whole wheat pasta",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "soya granules",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 100.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "garlic",
+    "qty": 5.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Boil pasta al dente.",
+   "Simmer soaked soya in a tomato-garlic sauce with herbs.",
+   "Toss and serve."
+  ],
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "tags": [
+   "fusion",
+   "high_protein"
+  ],
+  "protein_source": "soy"
+ },
+ {
+  "id": "chilli_soya_rice",
+  "name": "Chilli Soya with Veg Brown Rice",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Indo-Chinese",
+  "time_min": 30,
+  "calories": 480,
+  "protein": 29,
+  "carbs": 62,
+  "fat": 12,
+  "fibre": 8,
+  "cost": 32,
+  "ingredients": [
+   {
+    "name": "soya chunks",
+    "qty": 35.0,
+    "unit": "g"
+   },
+   {
+    "name": "brown rice",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "capsicum",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "spring onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "soy sauce",
+    "qty": 10.0,
+    "unit": "ml"
+   },
+   {
+    "name": "oil",
+    "qty": 10.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Cook brown rice; stir-fry vegetables on high heat.",
+   "Toss soya chunks in a soy-chilli sauce.",
+   "Serve over rice."
+  ],
+  "allergens": [
+   "soy"
+  ],
+  "tags": [
+   "indo_chinese",
+   "high_protein"
+  ],
+  "protein_source": "soy"
+ },
+ {
+  "id": "millet_pizza",
+  "name": "Bajra-Wheat Base Paneer Pizza",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Fusion",
+  "time_min": 40,
+  "calories": 520,
+  "protein": 26,
+  "carbs": 60,
+  "fat": 19,
+  "fibre": 8,
+  "cost": 48,
+  "ingredients": [
+   {
+    "name": "bajra flour",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "paneer",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "mozzarella",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "capsicum",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 50.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Knead bajra-wheat dough; rest and roll thin.",
+   "Top with tomato sauce, veg, paneer and cheese.",
+   "Bake, or cook covered on a tawa."
+  ],
+  "allergens": [
+   "dairy",
+   "gluten"
+  ],
+  "tags": [
+   "fusion",
+   "millet"
+  ],
+  "protein_source": "paneer"
+ },
+ {
+  "id": "chana_burger",
+  "name": "Chana-Oats Patty Burger",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Fusion",
+  "time_min": 35,
+  "calories": 480,
+  "protein": 20,
+  "carbs": 66,
+  "fat": 14,
+  "fibre": 12,
+  "cost": 32,
+  "ingredients": [
+   {
+    "name": "chickpeas",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "rolled oats",
+    "qty": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "burger bun",
+    "qty": 1.0,
+    "unit": "pcs"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "curd",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Mash chickpeas with oats and spices; shape patties.",
+   "Pan-roast or air-fry.",
+   "Assemble in a bun with onion and curd sauce."
+  ],
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "tags": [
+   "fusion",
+   "fibre"
+  ],
+  "protein_source": "chickpea"
+ },
+ {
+  "id": "masoor_dal_roti",
+  "name": "Masoor Dal with Roti & Salad",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Indian",
+  "time_min": 30,
+  "calories": 450,
+  "protein": 22,
+  "carbs": 70,
+  "fat": 8,
+  "fibre": 13,
+  "cost": 20,
+  "ingredients": [
+   {
+    "name": "masoor dal",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "cucumber",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Cook masoor dal until soft; temper.",
+   "Make rotis.",
+   "Serve with a cucumber-onion salad."
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "tags": [
+   "budget",
+   "quick"
+  ],
+  "protein_source": "dal"
+ },
+ {
+  "id": "kala_chana_millet_bowl",
+  "name": "Kala Chana & Little Millet Bowl",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "veg",
+  "cuisine": "Indian",
+  "time_min": 30,
+  "calories": 470,
+  "protein": 22,
+  "carbs": 68,
+  "fat": 10,
+  "fibre": 16,
+  "cost": 24,
+  "ingredients": [
+   {
+    "name": "kala chana",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "little millet",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "cucumber",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "lemon",
+    "qty": 0.5,
+    "unit": "pcs"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Pressure-cook soaked kala chana and millet.",
+   "Toss with veg, lemon and chaat masala."
+  ],
+  "allergens": [],
+  "tags": [
+   "millet",
+   "fibre",
+   "budget"
+  ],
+  "protein_source": "chickpea"
+ },
+ {
+  "id": "chicken_tikka_wrap",
+  "name": "Chicken Tikka Whole-Wheat Wrap",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "nonveg",
+  "cuisine": "Fusion",
+  "time_min": 25,
+  "calories": 500,
+  "protein": 42,
+  "carbs": 44,
+  "fat": 16,
+  "fibre": 5,
+  "cost": 58,
+  "ingredients": [
+   {
+    "name": "chicken",
+    "qty": 150.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 60.0,
+    "unit": "g"
+   },
+   {
+    "name": "curd",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Marinate chicken in spiced curd; pan-grill or air-fry.",
+   "Roll in roti with onion and mint chutney."
+  ],
+  "allergens": [
+   "gluten",
+   "dairy"
+  ],
+  "tags": [
+   "high_protein",
+   "fusion"
+  ],
+  "protein_source": "chicken"
+ },
+ {
+  "id": "egg_fried_rice",
+  "name": "Indo-Chinese Egg Fried Rice",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "egg",
+  "cuisine": "Indo-Chinese",
+  "time_min": 25,
+  "calories": 480,
+  "protein": 22,
+  "carbs": 64,
+  "fat": 14,
+  "fibre": 5,
+  "cost": 30,
+  "ingredients": [
+   {
+    "name": "eggs",
+    "qty": 2.0,
+    "unit": "pcs"
+   },
+   {
+    "name": "rice",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "mixed veg",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "spring onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "soy sauce",
+    "qty": 10.0,
+    "unit": "ml"
+   },
+   {
+    "name": "oil",
+    "qty": 10.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Scramble eggs and set aside.",
+   "Stir-fry veg and cooked rice with soy sauce.",
+   "Fold the eggs back in."
+  ],
+  "allergens": [
+   "egg",
+   "soy"
+  ],
+  "tags": [
+   "indo_chinese",
+   "budget"
+  ],
+  "protein_source": "egg"
+ },
+ {
+  "id": "fish_tikka_roti",
+  "name": "Fish Tikka with Roti & Salad",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "pesc",
+  "cuisine": "Indian",
+  "time_min": 30,
+  "calories": 440,
+  "protein": 36,
+  "carbs": 40,
+  "fat": 14,
+  "fibre": 5,
+  "cost": 68,
+  "ingredients": [
+   {
+    "name": "fish",
+    "qty": 130.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat flour",
+    "qty": 50.0,
+    "unit": "g"
+   },
+   {
+    "name": "curd",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 5.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Marinate fish in spiced curd.",
+   "Grill or air-fry 10 min.",
+   "Serve with roti and onion salad."
+  ],
+  "allergens": [
+   "fish",
+   "gluten",
+   "dairy"
+  ],
+  "tags": [
+   "high_protein"
+  ],
+  "protein_source": "fish"
+ },
+ {
+  "id": "chicken_hakka_noodles",
+  "name": "Chicken Hakka Noodles Bowl",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "diet": "nonveg",
+  "cuisine": "Indo-Chinese",
+  "time_min": 30,
+  "calories": 520,
+  "protein": 38,
+  "carbs": 60,
+  "fat": 12,
+  "fibre": 5,
+  "cost": 52,
+  "ingredients": [
+   {
+    "name": "chicken",
+    "qty": 120.0,
+    "unit": "g"
+   },
+   {
+    "name": "whole wheat noodles",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "capsicum",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "spring onion",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "soy sauce",
+    "qty": 10.0,
+    "unit": "ml"
+   },
+   {
+    "name": "oil",
+    "qty": 10.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Boil the noodles.",
+   "Stir-fry chicken and vegetables.",
+   "Toss with soy sauce and noodles."
+  ],
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "tags": [
+   "indo_chinese",
+   "high_protein"
+  ],
+  "protein_source": "chicken"
+ },
+ {
+  "id": "roasted_chana_chaat",
+  "name": "Roasted Chana Chaat",
+  "slots": [
+   "snack"
+  ],
+  "diet": "veg",
+  "cuisine": "Indian",
+  "time_min": 10,
+  "calories": 180,
+  "protein": 10,
+  "carbs": 26,
+  "fat": 4,
+  "fibre": 8,
+  "cost": 10,
+  "ingredients": [
+   {
+    "name": "roasted chana",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "lemon",
+    "qty": 0.25,
+    "unit": "pcs"
+   }
+  ],
+  "steps": [
+   "Mix everything with chaat masala and lemon."
+  ],
+  "allergens": [],
+  "tags": [
+   "budget",
+   "quick"
+  ],
+  "protein_source": "chickpea"
+ },
+ {
+  "id": "sprouts_chaat",
+  "name": "Sprouts Chaat",
+  "slots": [
+   "snack"
+  ],
+  "diet": "veg",
+  "cuisine": "Indian",
+  "time_min": 10,
+  "calories": 160,
+  "protein": 11,
+  "carbs": 24,
+  "fat": 2,
+  "fibre": 9,
+  "cost": 12,
+  "ingredients": [
+   {
+    "name": "sprouted moong",
+    "qty": 80.0,
+    "unit": "g"
+   },
+   {
+    "name": "onion",
+    "qty": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "lemon",
+    "qty": 0.25,
+    "unit": "pcs"
+   }
+  ],
+  "steps": [
+   "Steam sprouts 5 min; toss with veg, lemon and spices."
+  ],
+  "allergens": [],
+  "tags": [
+   "budget",
+   "quick",
+   "fibre"
+  ],
+  "protein_source": "dal"
+ },
+ {
+  "id": "curd_fruit_bowl",
+  "name": "Curd Bowl with Fruit & Seeds",
+  "slots": [
+   "snack"
+  ],
+  "diet": "veg",
+  "cuisine": "Modern",
+  "time_min": 5,
+  "calories": 180,
+  "protein": 10,
+  "carbs": 24,
+  "fat": 5,
+  "fibre": 3,
+  "cost": 18,
+  "ingredients": [
+   {
+    "name": "curd",
+    "qty": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "banana",
+    "qty": 0.5,
+    "unit": "pcs"
+   },
+   {
+    "name": "pumpkin seeds",
+    "qty": 10.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Top curd with sliced fruit and seeds."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "quick"
+  ],
+  "protein_source": "milk"
+ },
+ {
+  "id": "paneer_tikki_airfryer",
+  "name": "Air-Fryer Paneer Tikki",
+  "slots": [
+   "snack"
+  ],
+  "diet": "veg",
+  "cuisine": "Indian",
+  "time_min": 20,
+  "calories": 240,
+  "protein": 15,
+  "carbs": 14,
+  "fat": 14,
+  "fibre": 3,
+  "cost": 28,
+  "ingredients": [
+   {
+    "name": "paneer",
+    "qty": 70.0,
+    "unit": "g"
+   },
+   {
+    "name": "potato",
+    "qty": 40.0,
+    "unit": "g"
+   },
+   {
+    "name": "besan",
+    "qty": 10.0,
+    "unit": "g"
+   },
+   {
+    "name": "oil",
+    "qty": 3.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Mash paneer, potato, besan and spices; shape tikkis.",
+   "Air-fry at 180C for 10 min."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "air_fryer",
+   "high_protein"
+  ],
+  "protein_source": "paneer"
+ },
+ {
+  "id": "oats_pb_shake",
+  "name": "Oats Peanut Protein Shake",
+  "slots": [
+   "snack"
+  ],
+  "diet": "veg",
+  "cuisine": "Modern",
+  "time_min": 5,
+  "calories": 260,
+  "protein": 16,
+  "carbs": 28,
+  "fat": 9,
+  "fibre": 3,
+  "cost": 22,
+  "ingredients": [
+   {
+    "name": "milk",
+    "qty": 200.0,
+    "unit": "ml"
+   },
+   {
+    "name": "rolled oats",
+    "qty": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "peanut butter",
+    "qty": 10.0,
+    "unit": "g"
+   },
+   {
+    "name": "skimmed milk powder",
+    "qty": 15.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Blend all ingredients until smooth."
+  ],
+  "allergens": [
+   "dairy",
+   "peanut"
+  ],
+  "tags": [
+   "shake",
+   "quick"
+  ],
+  "protein_source": "milk"
+ },
+ {
+  "id": "egg_chaat",
+  "name": "Boiled Egg Chaat",
+  "slots": [
+   "snack"
+  ],
+  "diet": "egg",
+  "cuisine": "Indian",
+  "time_min": 10,
+  "calories": 180,
+  "protein": 15,
+  "carbs": 6,
+  "fat": 10,
+  "fibre": 1,
+  "cost": 14,
+  "ingredients": [
+   {
+    "name": "eggs",
+    "qty": 2.0,
+    "unit": "pcs"
+   },
+   {
+    "name": "onion",
+    "qty": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "tomato",
+    "qty": 20.0,
+    "unit": "g"
+   },
+   {
+    "name": "chaat masala",
+    "qty": 2.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Chop boiled eggs; toss with onion, tomato and chaat masala."
+  ],
+  "allergens": [
+   "egg"
+  ],
+  "tags": [
+   "quick",
+   "high_protein"
+  ],
+  "protein_source": "egg"
+ },
+ {
+  "id": "makhana_masala",
+  "name": "Roasted Masala Makhana",
+  "slots": [
+   "snack"
+  ],
+  "diet": "veg",
+  "cuisine": "Indian",
+  "time_min": 10,
+  "calories": 150,
+  "protein": 5,
+  "carbs": 20,
+  "fat": 5,
+  "fibre": 3,
+  "cost": 15,
+  "ingredients": [
+   {
+    "name": "makhana",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "ghee",
+    "qty": 3.0,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Roast makhana in ghee until crisp; season."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "light"
+  ],
+  "protein_source": "makhana"
+ },
+ {
+  "id": "protein_mousse",
+  "name": "Hung-Curd Chocolate Protein Mousse",
+  "slots": [
+   "dessert"
+  ],
+  "diet": "veg",
+  "cuisine": "Modern",
+  "time_min": 10,
+  "calories": 170,
+  "protein": 12,
+  "carbs": 20,
+  "fat": 5,
+  "fibre": 2,
+  "cost": 20,
+  "ingredients": [
+   {
+    "name": "curd",
+    "qty": 200.0,
+    "unit": "g"
+   },
+   {
+    "name": "cocoa powder",
+    "qty": 8.0,
+    "unit": "g"
+   },
+   {
+    "name": "jaggery",
+    "qty": 15.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Hang curd for 2 hrs; whisk with cocoa and jaggery; chill."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "high_protein",
+   "dessert"
+  ],
+  "protein_source": "milk"
+ },
+ {
+  "id": "oats_banana_brownie",
+  "name": "Air-Fryer Oats-Banana Brownie",
+  "slots": [
+   "dessert"
+  ],
+  "diet": "veg",
+  "cuisine": "Modern",
+  "time_min": 25,
+  "calories": 220,
+  "protein": 7,
+  "carbs": 34,
+  "fat": 7,
+  "fibre": 4,
+  "cost": 16,
+  "ingredients": [
+   {
+    "name": "rolled oats",
+    "qty": 30.0,
+    "unit": "g"
+   },
+   {
+    "name": "banana",
+    "qty": 1.0,
+    "unit": "pcs"
+   },
+   {
+    "name": "cocoa powder",
+    "qty": 8.0,
+    "unit": "g"
+   },
+   {
+    "name": "jaggery",
+    "qty": 10.0,
+    "unit": "g"
+   },
+   {
+    "name": "peanut butter",
+    "qty": 5.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Blend everything; pour into a tin.",
+   "Air-fry at 170C for 15 min."
+  ],
+  "allergens": [
+   "peanut"
+  ],
+  "tags": [
+   "air_fryer",
+   "dessert"
+  ],
+  "protein_source": "oats"
+ },
+ {
+  "id": "ragi_pudding",
+  "name": "Ragi Chocolate Pudding",
+  "slots": [
+   "dessert"
+  ],
+  "diet": "veg",
+  "cuisine": "Millet",
+  "time_min": 15,
+  "calories": 200,
+  "protein": 7,
+  "carbs": 32,
+  "fat": 5,
+  "fibre": 3,
+  "cost": 14,
+  "ingredients": [
+   {
+    "name": "ragi flour",
+    "qty": 25.0,
+    "unit": "g"
+   },
+   {
+    "name": "milk",
+    "qty": 150.0,
+    "unit": "ml"
+   },
+   {
+    "name": "jaggery",
+    "qty": 12.0,
+    "unit": "g"
+   },
+   {
+    "name": "cocoa powder",
+    "qty": 5.0,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   "Whisk ragi into milk; cook, stirring, until thick.",
+   "Add jaggery and cocoa; chill."
+  ],
+  "allergens": [
+   "dairy"
+  ],
+  "tags": [
+   "millet",
+   "dessert"
+  ],
+  "protein_source": "millet"
+ }
+]
