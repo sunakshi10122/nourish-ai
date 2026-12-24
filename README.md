@@ -4,7 +4,7 @@
 
 MCA (AI) practical project · Python · LangGraph · LangChain (optional LLM) · Streamlit
 
-![CI](https://github.com/<your-username>/nourish-ai/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/sunakshi10122/nourish-ai/actions/workflows/ci.yml/badge.svg)
 
 ## Features
 - **3-step progressive onboarding** (about you → food & budget → taste & kitchen) with sensible defaults; edit anytime.
@@ -19,7 +19,7 @@ MCA (AI) practical project · Python · LangGraph · LangChain (optional LLM) ·
 
 ## Quick start
 ```bash
-git clone https://github.com/<your-username>/nourish-ai.git && cd nourish-ai
+git clone https://github.com/sunakshi10122/nourish-ai.git && cd nourish-ai
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
